@@ -12,7 +12,7 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | # | Case study | Business question | SQL skills | Status |
 |---|---|---|---|---|
 | 01 | [**Danny's Diner**](01-dannys-diner) | Should a small restaurant expand its loyalty programme? | `JOIN` / `LEFT JOIN`, CTEs, `DENSE_RANK() OVER (PARTITION BY …)`, `CASE WHEN`, `DATE_ADD`, `GROUP_CONCAT` | ✅ Complete · [posted on LinkedIn](https://www.linkedin.com/in/sojol-hossain-data/recent-activity/all/) |
-| 02 | Pizza Runner | Delivery operations, runner performance, data cleaning | | 🔜 Next |
+| 02 | [**Pizza Runner**](02-pizza-runner) | Delivery operations, runner performance, data cleaning | Data cleaning, `JOIN`s, CTEs, date/time functions | 🟡 In progress (Dec 2026) |
 | 03 | Foodie-Fi | Subscription plans and churn | | ⬜ Planned |
 
 ## ⭐ Highlights from Danny's Diner
