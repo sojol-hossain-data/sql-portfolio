@@ -12,8 +12,14 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | # | Case study | Business question | SQL skills | Status |
 |---|---|---|---|---|
 | 01 | [**Danny's Diner**](01-dannys-diner) | Should a small restaurant expand its loyalty programme? | `JOIN` / `LEFT JOIN`, CTEs, `DENSE_RANK() OVER (PARTITION BY …)`, `CASE WHEN`, `DATE_ADD`, `GROUP_CONCAT` | ✅ Complete · [posted on LinkedIn](https://www.linkedin.com/in/sojol-hossain-data/recent-activity/all/) |
-| 02 | [**Pizza Runner**](02-pizza-runner) | Delivery operations, runner performance, data cleaning | Data cleaning, `JOIN`s, CTEs, date/time functions | 🟡 In progress (Dec 2026) |
-| 03 | Foodie-Fi | Subscription plans and churn | | ⬜ Planned |
+| 02 | [**Pizza Runner**](02-pizza-runner) | How can a pizza delivery business improve speed, staffing and stock? | Data cleaning (`CASE`, `TRIM`, `REPLACE`, `CAST`), CTEs, `ROW_NUMBER()`, `JSON_TABLE`, `FIND_IN_SET`, `TIMESTAMPDIFF`, `CHECK` constraints | ✅ Complete (all 28 questions) |
+| 03 | Foodie-Fi | Subscription plans and churn | | 🔜 Next |
+
+## ⭐ Highlights from Pizza Runner
+- **Cleaned messy data first:** "no value" was stored 4 different ways, and distances and times had units mixed into the numbers.
+- **Revenue $138; $94.44 left** after paying runners $0.30/km. Runner pay takes about 32% of revenue.
+- **Each extra pizza adds about 10 minutes** of kitchen time, and 2 of 10 orders were cancelled.
+- **Spotted a data-quality issue:** one delivery implies 93.6 km/h, which isn't realistic for a city run.
 
 ## ⭐ Highlights from Danny's Diner
 - **Ramen drives the business:** 8 of 15 orders.
