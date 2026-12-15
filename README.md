@@ -14,7 +14,14 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | 01 | [**Danny's Diner**](01-dannys-diner) | Should a small restaurant expand its loyalty programme? | `JOIN` / `LEFT JOIN`, CTEs, `DENSE_RANK() OVER (PARTITION BY …)`, `CASE WHEN`, `DATE_ADD`, `GROUP_CONCAT` | ✅ Complete · [posted on LinkedIn](https://www.linkedin.com/in/sojol-hossain-data/recent-activity/all/) |
 | 02 | [**Pizza Runner**](02-pizza-runner) | How can a pizza delivery business improve speed, staffing and stock? | Data cleaning (`CASE`, `TRIM`, `REPLACE`, `CAST`), CTEs, `ROW_NUMBER()`, `JSON_TABLE`, `FIND_IN_SET`, `TIMESTAMPDIFF`, `CHECK` constraints | ✅ Complete (all 28 questions) |
 | 03 | [**Foodie-Fi**](03-foodie-fi) | Where do subscribers churn, and how fast is revenue growing? | Window functions (`LAG`, `LEAD`, `ROW_NUMBER`), **recursive CTE**, named `WINDOW`, conditional aggregation, date functions | ✅ Complete (A–D + payments challenge) |
-| 04 | Data Bank | Customer balances and data allocation | | 🔜 Next |
+| 04 | [**Data Bank**](04-data-bank) | How much cloud storage should a neo-bank provision, and how do customers move between nodes? | **Gaps and islands**, recursive CTEs (day and month lists, daily compounding), running totals, percentiles, `CROSS JOIN` gap-filling | ✅ Complete (A–D + extension) |
+| 05 | Data Mart | Sales impact of a packaging change | | 🔜 Next |
+
+## ⭐ Highlights from Data Bank
+- **Used gaps and islands** to merge repeat stays on the same node, so customers move to a *different* node every 17.7 days, not 14.6.
+- **Modelled three storage options:** real-time provisioning needs 20–74% more storage than month-end balances.
+- **Built daily compounding interest with a recursive CTE:** 6% interest adds about 1.7% to storage by April.
+- **Customers spend more than they deposit:** 56.8% end April with a negative balance.
 
 ## ⭐ Highlights from Foodie-Fi
 - **Built a 2020 payments table (4,446 rows) with a recursive CTE,** following real billing rules for upgrades, pro-rated amounts and churn.
