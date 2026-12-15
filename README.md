@@ -13,7 +13,14 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 |---|---|---|---|---|
 | 01 | [**Danny's Diner**](01-dannys-diner) | Should a small restaurant expand its loyalty programme? | `JOIN` / `LEFT JOIN`, CTEs, `DENSE_RANK() OVER (PARTITION BY …)`, `CASE WHEN`, `DATE_ADD`, `GROUP_CONCAT` | ✅ Complete · [posted on LinkedIn](https://www.linkedin.com/in/sojol-hossain-data/recent-activity/all/) |
 | 02 | [**Pizza Runner**](02-pizza-runner) | How can a pizza delivery business improve speed, staffing and stock? | Data cleaning (`CASE`, `TRIM`, `REPLACE`, `CAST`), CTEs, `ROW_NUMBER()`, `JSON_TABLE`, `FIND_IN_SET`, `TIMESTAMPDIFF`, `CHECK` constraints | ✅ Complete (all 28 questions) |
-| 03 | Foodie-Fi | Subscription plans and churn | | 🔜 Next |
+| 03 | [**Foodie-Fi**](03-foodie-fi) | Where do subscribers churn, and how fast is revenue growing? | Window functions (`LAG`, `LEAD`, `ROW_NUMBER`), **recursive CTE**, named `WINDOW`, conditional aggregation, date functions | ✅ Complete (A–D + payments challenge) |
+| 04 | Data Bank | Customer balances and data allocation | | 🔜 Next |
+
+## ⭐ Highlights from Foodie-Fi
+- **Built a 2020 payments table (4,446 rows) with a recursive CTE,** following real billing rules for upgrades, pro-rated amounts and churn.
+- **$100,555 revenue in 2020**, with pro monthly the biggest earner (42%).
+- **30.7% of customers churned,** including 9% straight after the free trial.
+- **The November revenue dip (−14.4%)** came from lumpy annual payments, not lost customers, so MRR is the better growth measure.
 
 ## ⭐ Highlights from Pizza Runner
 - **Cleaned messy data first:** "no value" was stored 4 different ways, and distances and times had units mixed into the numbers.
