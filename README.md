@@ -15,7 +15,13 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | 02 | [**Pizza Runner**](02-pizza-runner) | How can a pizza delivery business improve speed, staffing and stock? | Data cleaning (`CASE`, `TRIM`, `REPLACE`, `CAST`), CTEs, `ROW_NUMBER()`, `JSON_TABLE`, `FIND_IN_SET`, `TIMESTAMPDIFF`, `CHECK` constraints | ✅ Complete (all 28 questions) |
 | 03 | [**Foodie-Fi**](03-foodie-fi) | Where do subscribers churn, and how fast is revenue growing? | Window functions (`LAG`, `LEAD`, `ROW_NUMBER`), **recursive CTE**, named `WINDOW`, conditional aggregation, date functions | ✅ Complete (A–D + payments challenge) |
 | 04 | [**Data Bank**](04-data-bank) | How much cloud storage should a neo-bank provision, and how do customers move between nodes? | **Gaps and islands**, recursive CTEs (day and month lists, daily compounding), running totals, percentiles, `CROSS JOIN` gap-filling | ✅ Complete (A–D + extension) |
-| 05 | Data Mart | Sales impact of a packaging change | | 🔜 Next |
+| 05 | [**Data Mart**](05-data-mart) | What did a switch to sustainable packaging do to sales, and who was hit hardest? | Data cleaning (`STR_TO_DATE`, `CASE` mapping, `CREATE TABLE … AS SELECT`), before/after windows with `DATE_ADD`/`DATE_SUB`, conditional aggregation, recursive CTE + gaps and islands, `UNION ALL` comparisons | ✅ Complete (sections 1–3 + impact analysis) |
+
+## ⭐ Highlights from Data Mart
+- **Cleaned the data in one query:** text dates (`'26/3/18'`) became real dates, and the text value `'null'` became `unknown`.
+- **Sales fell 2.14% ($152M)** in the 12 weeks after the packaging change. 2018 and 2019 were flat over the same weeks, so the drop is not seasonal.
+- **Hit hardest:** Retail (−2.4%), Asia (−3.3%) and guest customers (−3.0%). Shopify grew 7.2% and Europe 4.7%.
+- **Avoided a common trap:** averaging the `avg_transaction` column overstates Retail basket size by about $5; total sales ÷ total transactions is the right measure.
 
 ## ⭐ Highlights from Data Bank
 - **Used gaps and islands** to merge repeat stays on the same node, so customers move to a *different* node every 17.7 days, not 14.6.
