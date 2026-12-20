@@ -16,6 +16,13 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | 03 | [**Foodie-Fi**](03-foodie-fi) | Where do subscribers churn, and how fast is revenue growing? | Window functions (`LAG`, `LEAD`, `ROW_NUMBER`), **recursive CTE**, named `WINDOW`, conditional aggregation, date functions | ✅ Complete (A–D + payments challenge) |
 | 04 | [**Data Bank**](04-data-bank) | How much cloud storage should a neo-bank provision, and how do customers move between nodes? | **Gaps and islands**, recursive CTEs (day and month lists, daily compounding), running totals, percentiles, `CROSS JOIN` gap-filling | ✅ Complete (A–D + extension) |
 | 05 | [**Data Mart**](05-data-mart) | What did a switch to sustainable packaging do to sales, and who was hit hardest? | Data cleaning (`STR_TO_DATE`, `CASE` mapping, `CREATE TABLE … AS SELECT`), before/after windows with `DATE_ADD`/`DATE_SUB`, conditional aggregation, recursive CTE + gaps and islands, `UNION ALL` comparisons | ✅ Complete (sections 1–3 + impact analysis) |
+| 06 | [**Clique Bait**](06-clique-bait) | Where do online shoppers drop out of the funnel, and do ads and campaigns drive sales? | Multi-table `JOIN`s, funnel analysis with conditional aggregation, `COUNT(DISTINCT …)`, `GROUP_CONCAT(… ORDER BY …)`, `CREATE TABLE … AS SELECT`, date-range joins | ✅ Complete (sections 1–3 + 5 insights) |
+
+## ⭐ Highlights from Clique Bait
+- **Built a product funnel table in one query:** views → cart adds → abandoned → purchases for all 9 products.
+- **Ad clicks are the strongest buying signal:** visits with an ad click convert at 88.9%, against 38.7% with no ad.
+- **No campaign lifted overall conversion** (48–50% vs 52.4% with no campaign), but users who saw an ad bought about twice as often.
+- **Lobster** has the best view-to-purchase rate (48.7%); **Russian Caviar** is abandoned most (26.3% of cart adds).
 
 ## ⭐ Highlights from Data Mart
 - **Cleaned the data in one query:** text dates (`'26/3/18'`) became real dates, and the text value `'null'` became `unknown`.
