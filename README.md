@@ -17,6 +17,13 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | 04 | [**Data Bank**](04-data-bank) | How much cloud storage should a neo-bank provision, and how do customers move between nodes? | **Gaps and islands**, recursive CTEs (day and month lists, daily compounding), running totals, percentiles, `CROSS JOIN` gap-filling | ✅ Complete (A–D + extension) |
 | 05 | [**Data Mart**](05-data-mart) | What did a switch to sustainable packaging do to sales, and who was hit hardest? | Data cleaning (`STR_TO_DATE`, `CASE` mapping, `CREATE TABLE … AS SELECT`), before/after windows with `DATE_ADD`/`DATE_SUB`, conditional aggregation, recursive CTE + gaps and islands, `UNION ALL` comparisons | ✅ Complete (sections 1–3 + impact analysis) |
 | 06 | [**Clique Bait**](06-clique-bait) | Where do online shoppers drop out of the funnel, and do ads and campaigns drive sales? | Multi-table `JOIN`s, funnel analysis with conditional aggregation, `COUNT(DISTINCT …)`, `GROUP_CONCAT(… ORDER BY …)`, `CREATE TABLE … AS SELECT`, date-range joins | ✅ Complete (sections 1–3 + 5 insights) |
+| 07 | [**Balanced Tree**](07-balanced-tree) | Which products, segments and categories drive a clothing brand's sales, and what goes in a monthly report? | Window functions (`RANK`, `SUM() OVER (PARTITION BY …)`), percentile interpolation, 3-way self-joins, hierarchy self-joins, CTEs, monthly reporting | ✅ Complete (all questions + bonus) |
+
+## ⭐ Highlights from Balanced Tree
+- **$1.29M revenue, 45,216 items, 2,500 transactions** in one quarter; discounts cost 12.1% of revenue.
+- **Two products carry the business:** Blue Polo Shirt and Grey Fashion Jacket make up 33% of revenue.
+- **Found the most common 3-product basket** with a 3-way self-join: White Tee + Grey Fashion Jacket + Teal Button Up (352 transactions).
+- **Rebuilt the product table from a hierarchy** by joining it to itself, matching all 12 rows exactly.
 
 ## ⭐ Highlights from Clique Bait
 - **Built a product funnel table in one query:** views → cart adds → abandoned → purchases for all 9 products.
