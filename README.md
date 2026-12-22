@@ -18,6 +18,16 @@ I share a walkthrough of each one on [LinkedIn](https://www.linkedin.com/in/sojo
 | 05 | [**Data Mart**](05-data-mart) | What did a switch to sustainable packaging do to sales, and who was hit hardest? | Data cleaning (`STR_TO_DATE`, `CASE` mapping, `CREATE TABLE … AS SELECT`), before/after windows with `DATE_ADD`/`DATE_SUB`, conditional aggregation, recursive CTE + gaps and islands, `UNION ALL` comparisons | ✅ Complete (sections 1–3 + impact analysis) |
 | 06 | [**Clique Bait**](06-clique-bait) | Where do online shoppers drop out of the funnel, and do ads and campaigns drive sales? | Multi-table `JOIN`s, funnel analysis with conditional aggregation, `COUNT(DISTINCT …)`, `GROUP_CONCAT(… ORDER BY …)`, `CREATE TABLE … AS SELECT`, date-range joins | ✅ Complete (sections 1–3 + 5 insights) |
 | 07 | [**Balanced Tree**](07-balanced-tree) | Which products, segments and categories drive a clothing brand's sales, and what goes in a monthly report? | Window functions (`RANK`, `SUM() OVER (PARTITION BY …)`), percentile interpolation, 3-way self-joins, hierarchy self-joins, CTEs, monthly reporting | ✅ Complete (all questions + bonus) |
+| 08 | [**Fresh Segments**](08-fresh-segments) | Which online interests define a client's customers, and can the monthly ad metrics be trusted? | Data cleaning (`'NULL'` text, `ALTER TABLE … MODIFY`, `STR_TO_DATE`), `NOT EXISTS` anti-joins, `RANK` / `ROW_NUMBER` / `LAG`, rolling `AVG() OVER (ROWS BETWEEN …)`, `STDDEV_SAMP`, cumulative % | ✅ Complete (all 4 sections) |
+
+## 🏁 All 8 case studies complete
+I've now solved every case study in the 8 Week SQL Challenge, from basic joins in Danny's Diner to data cleaning, gaps and islands, recursive CTEs and rolling window calculations.
+
+## ⭐ Highlights from Fresh Segments
+- **Cleaned before analysing:** 1,194 rows (8.4%) had no month, and missing values were stored as the text `'NULL'`. I converted `month_year` from `'07-2018'` text to a real `DATE`.
+- **Chose a data-backed cut-off:** interests seen in 6+ months cover 90.85% of interests; dropping the rest removes only 400 rows (about 3%).
+- **Matched the expected output exactly** for the 3-month rolling average of the top interest, using `LAG` and `AVG() OVER (ROWS BETWEEN 2 PRECEDING AND CURRENT ROW)`.
+- **Flagged a business risk:** the top average composition fell from 9.14 (Oct 2018) to about 2.7 by mid-2019.
 
 ## ⭐ Highlights from Balanced Tree
 - **$1.29M revenue, 45,216 items, 2,500 transactions** in one quarter; discounts cost 12.1% of revenue.
